@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Skontaktuj się z autorem dziennika z Mistrzostw Świata 2025. Formularz kontaktowy i dane do kontaktu.">
+    <meta name="keywords" content="kontakt, formularz, bolelśnik, Mistrzostwa Świata 2025">
+    <meta name="author" content="Marek Kowalski">
+    <meta name="robots" content="index, follow">
+    <meta property="og:title" content="Kontakt - Mój Dziennik z MŚ 2025">
+    <meta property="og:description" content="Skontaktuj się z autorem dziennika">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://www.example.com/kontakt.html">
+    <title>Kontakt | Mój Dziennik z MŚ 2025</title>
+    <link rel="icon" type="image/jpeg" href="favicon.jpg">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&family=Inter:wght@300;400;500;600&family=Merriweather:wght@300;400;700&family=Source+Sans+Pro:wght@300;400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "ContactPage",
+      "name": "Kontakt",
+      "description": "Formularz kontaktowy i dane do kontaktu",
+      "url": "https://www.example.com/kontakt.html"
+    }
+    </script>
+</head>
+<body>
+    <div class="page-loader">
+        <div class="loader-content">
+            <div class="loader-spinner"></div>
+            <p>Ładowanie...</p>
+        </div>
+    </div>
+
+    <header class="main-header">
+        <nav class="navbar" role="navigation" aria-label="Główne menu">
+            <div class="nav-container">
+                <a href="site.html" class="logo" aria-label="Strona główna">
+                    <span class="logo-text">MŚ 2025</span>
+                    <span class="logo-subtitle">Dziennik Bolelśnika</span>
+                </a>
+                <button class="burger-menu" aria-label="Otwórz menu" aria-expanded="false">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+                <ul class="nav-menu">
+                    <li><a href="site.html">Strona Główna</a></li>
+                    <li><a href="artykul-1.html">Atmosfera na Stadionie</a></li>
+                    <li><a href="artykul-2.html">Spotkania z Fanami</a></li>
+                    <li><a href="artykul-3.html">Emocje z Meczów</a></li>
+                    <li><a href="o-mnie.html">O Mnie</a></li>
+                    <li><a href="kontakt.html" class="active">Kontakt</a></li>
+                </ul>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <section class="article-page">
+            <div class="contact-form">
+                <h1>Skontaktuj Się Ze Mną</h1>
+                <p style="margin-bottom: 30px; color: var(--text-secondary);">Jeśli chcesz się ze mną skontaktować, podzielić się swoimi doświadczeniami lub po prostu porozmawiać o piłce nożnej, wypełnij formularz poniżej. Odpowiem tak szybko, jak to możliwe.</p>
+                
+                <form id="contactForm" aria-label="Formularz kontaktowy">
+                    <div class="form-group">
+                        <label for="name">Imię i Nazwisko *</label>
+                        <input type="text" id="name" name="name" required aria-required="true">
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="email">Email *</label>
+                        <input type="email" id="email" name="email" required aria-required="true">
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="subject">Temat</label>
+                        <input type="text" id="subject" name="subject">
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="message">Wiadomość *</label>
+                        <textarea id="message" name="message" required aria-required="true"></textarea>
+                    </div>
+                    
+                    <button type="submit" class="submit-btn">Wyślij Wiadomość</button>
+                </form>
+
+                <div style="margin-top: 50px; padding-top: 30px; border-top: 2px solid var(--border-color);">
+                    <h2 style="font-family: 'Merriweather', serif; font-size: 1.8rem; margin-bottom: 20px; color: var(--primary-color);">Dane Kontaktowe</h2>
+                    <p><strong>Email:</strong> <a href="mailto:marek.kowalski@example.com" style="color: var(--accent-color); text-decoration: none;">marek.kowalski@example.com</a></p>
+                    <p><strong>Telefon:</strong> +48 123 456 789</p>
+                    <p><strong>Lokalizacja:</strong> Warszawa, Polska</p>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="main-footer">
+        <div class="footer-container">
+            <div class="footer-section">
+                <h3>O Stronie</h3>
+                <p>Osobisty dziennik z Mistrzostw Świata w Piłce Nożnej 2025. Prawdziwe doświadczenia bolelśnika, który miał przywilej być częścią największego turnieju piłkarskiego.</p>
+            </div>
+            <div class="footer-section">
+                <h3>Nawigacja</h3>
+                <ul>
+                    <li><a href="site.html">Strona Główna</a></li>
+                    <li><a href="artykul-1.html">Atmosfera na Stadionie</a></li>
+                    <li><a href="artykul-2.html">Spotkania z Fanami</a></li>
+                    <li><a href="artykul-3.html">Emocje z Meczów</a></li>
+                    <li><a href="o-mnie.html">O Mnie</a></li>
+                    <li><a href="kontakt.html">Kontakt</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h3>Kontakt</h3>
+                <p>Email: <a href="mailto:marek.kowalski@example.com">marek.kowalski@example.com</a></p>
+                <p>Telefon: +48 123 456 789</p>
+                <p>Warszawa, Polska</p>
+            </div>
+            <div class="footer-section">
+                <h3>Informacje Prawne</h3>
+                <ul>
+                    <li><a href="policy.html">Polityka Prywatności</a></li>
+                    <li><a href="sitemap.xml">Mapa Strony</a></li>
+                </ul>
+                <p class="footer-update">Ostatnia aktualizacja: Styczeń 2025</p>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2025 Marek Kowalski. Wszystkie prawa zastrzeżone.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

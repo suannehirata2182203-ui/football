@@ -1,0 +1,18 @@
+{
+  "name": "football-wp",
+  "version": "1.0.0",
+  "description": "Mój Dziennik z Mistrzostw Świata 2025",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "keywords": ["football", "world-cup", "blog"],
+  "author": "Marek Kowalski",
+  "license": "MIT",
+  "dependencies": {
+    "express": "^4.18.2"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
